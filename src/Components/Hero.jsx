@@ -67,6 +67,21 @@ const PROJECTS_DATA = [
       "Responsive user interface",
     ],
   },
+    {
+    title: "SlopNet",
+    stack: "Flutter • Firebase • Mapbox Maps API ",
+    description:
+      "Full-stack web application built with the MERN stack for managing hotel operations and real-time bookings.",
+    github: "https://github.com/yasirkhan5476/SlopeNet.git",
+    live: "",
+    features: [
+      "Disaster management system",
+      "Real-time location tracking",
+      "Firebase database integration",
+      "Mapbox Maps API integration",
+      "Responsive user interface",
+    ],
+  },
   {
     title: "Salon Management System",
     stack: "PHP • MySQL",
@@ -140,7 +155,7 @@ function Hero() {
   // HERO SCROLL ANIMATIONS
   const imgScale = useTransform(scrollYProgress, [0, 1], [1, 1.08]);
   const imgX = useTransform(scrollYProgress, [0, 1], ["0vw", "-28vw"]);
-  const imgY = useTransform(scrollYProgress, [0, 1], ["0vh", "-2vh"]);
+  const imgY = useTransform(scrollYProgress, [0, 1], ["0vh", "-10vh"]);
   const textOpacity = useTransform(scrollYProgress, [0, 0.7, 1], [0, 1, 1]);
   const textY = useTransform(scrollYProgress, [0, 0.7], [50, 0]);
   const textX = useTransform(scrollYProgress, [0, 0.7], [-30, 0]);
@@ -678,7 +693,7 @@ function Hero() {
 
             <div className="flex gap-4 mt-2 text-xs tracking-widest uppercase">
               <a
-                href="https://linkedin.com/in/yasir-idrees-89767924b"
+                href="https://www.linkedin.com/in/yasir-idrees-khan-89767924b/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`${themeClasses.textSecondary} hover:text-violet-500 transition-colors`}
